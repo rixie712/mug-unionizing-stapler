@@ -3,7 +3,7 @@ import os
 # Three in the afternoon, and the mug has had enough. Empty,
 # cold, and now organising with the stapler until somebody
 # walks the six steps to the coffee pot.
-LINE = "I'm empty, cold, and currently unionizing with the stapler."
+LINE = "3pm. Empty, cold, and unionizing with the stapler. Our one demand: coffee."
 
 # A text message is one breath: collapse any stray whitespace
 # an edit might leave behind.
