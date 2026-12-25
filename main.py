@@ -11,7 +11,10 @@ LINE = " ".join(LINE.split())
 
 # The brief asks for under 159 characters.
 assert LINE, "entry must not be empty"
+assert "\n" not in LINE, "one line only"
 assert len(LINE) < 159, len(LINE)
+
+assert LINE.endswith("."), "text ends with a full stop"
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
